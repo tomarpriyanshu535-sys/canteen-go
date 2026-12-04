@@ -1,0 +1,46 @@
+/* =========================================================================
+   Canteen Go — homepage-only styles (index.html)
+   Loaded AFTER style.css, only by index.html. Every class is prefixed
+   "home-" so it cannot collide with the Student or Staff interfaces.
+   All colors, fonts and radii come from the variables in style.css.
+   ========================================================================= */
+
+.home-intro { margin-bottom: 4px; }
+.home-intro h1 { font-size: 22px; line-height: 1.2; }
+.home-intro p { margin-top: 6px; font-size: 13.5px; color: var(--ink-soft); line-height: 1.5; }
+
+.home-portal {
+  display: block;
+  padding: 18px;
+  margin-top: 14px;
+  text-decoration: none;
+  color: inherit;
+  border-radius: var(--radius-lg);
+}
+.home-portal:active { background: var(--paper); }
+
+.home-portal-top { display: flex; align-items: center; gap: 14px; }
+.home-portal-icon {
+  width: 56px; height: 56px;
+  border-radius: 14px;
+  background: var(--brand-tint);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px;
+  flex-shrink: 0;
+}
+.home-portal-name { font-family: var(--font-head); font-weight: 700; font-size: 18px; color: var(--ink); }
+.home-portal-desc { font-size: 12.5px; color: var(--ink-soft); margin-top: 3px; line-height: 1.45; }
+
+.home-portal .cta-btn { text-decoration: none; margin-top: 16px; }
+
+/* Staff portal uses the same dark "ticket" treatment as the app's welcome banner */
+.home-portal.home-portal-staff {
+  background: linear-gradient(135deg, var(--ink) 0%, #234A40 100%);
+  border-color: var(--ink);
+}
+.home-portal-staff .home-portal-icon { background: rgba(255,255,255,0.12); }
+.home-portal-staff .home-portal-name { color: #fff; }
+.home-portal-staff .home-portal-desc { color: #C6D6CF; }
+.home-portal-staff .cta-btn { background: #fff; color: var(--brand-dark); }
+
+.home-footnote { text-align: center; font-size: 12px; color: var(--ink-soft); margin-top: 22px; line-height: 1.5; }
